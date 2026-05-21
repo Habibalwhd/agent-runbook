@@ -4,6 +4,8 @@
 
 AgentRunbook is a local-first web app that helps builders turn messy AI agent plans, terminal commands, risk notes, rollback steps, and verification evidence into reviewer-ready Markdown runbooks.
 
+![AgentRunbook screenshot](public/screenshot.png)
+
 ## Live project
 - Live demo: https://agent-runbook.vercel.app
 - Builder: https://agent-runbook.vercel.app/builder
