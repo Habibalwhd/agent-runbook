@@ -10,7 +10,7 @@ const blankCheck = { item: "", method: "", evidence: "" };
 const sample: RunbookInput = {
   projectName: "AgentRunbook",
   tagline: "a deployment runbook generator for AI agent builders",
-  githubUrl: "https://github.com/yourname/agent-runbook",
+  githubUrl: "https://github.com/Habibalwhd/agent-runbook",
   demoUrl: "https://agent-runbook.vercel.app",
   environment: "Vercel production",
   agentTool: "Hermes Agent + Codex",

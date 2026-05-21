@@ -4,6 +4,13 @@
 
 AgentRunbook is a local-first web app that helps builders turn messy AI agent plans, terminal commands, risk notes, rollback steps, and verification evidence into reviewer-ready Markdown runbooks.
 
+## Live project
+- Live demo: https://agent-runbook.vercel.app
+- Builder: https://agent-runbook.vercel.app/builder
+- Examples: https://agent-runbook.vercel.app/examples
+- PRD: https://agent-runbook.vercel.app/PRD.md
+- GitHub repository: https://github.com/Habibalwhd/agent-runbook
+
 ## Why this matters
 AI agents can plan, code, debug, and deploy quickly, but the operational trail is often scattered. AgentRunbook makes the work reviewable by documenting what the agent was asked to do, which commands were run, what could fail, how to recover, and which evidence proves the result is safe to ship.
 

@@ -3,6 +3,10 @@
 ## Summary
 This sample describes how an AI agent ships a no-login Next.js MVP to Vercel with clear commands, risks, rollback, and verification notes.
 
+## Public Links
+- GitHub: https://github.com/Habibalwhd/agent-runbook
+- Live demo: https://agent-runbook.vercel.app
+
 ## Agent Workflow
 - Agent tool: Hermes Agent + Codex
 - Model series: routed models
